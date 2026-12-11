@@ -4,150 +4,74 @@
 
 ![cyan](https://img.shields.io/badge/-%232DE7FF-2DE7FF?style=flat-square) ![magenta](https://img.shields.io/badge/-%23FF42C6-FF42C6?style=flat-square) ![lime](https://img.shields.io/badge/-%23C4FF4D-C4FF4D?style=flat-square) ![violet](https://img.shields.io/badge/-%238E64FF-8E64FF?style=flat-square) ![ice](https://img.shields.io/badge/-%23E9F2FF-E9F2FF?style=flat-square)
 
-2nd Year EEE student in Bangalore. Backend & data analytics.
-Most of my public work is TypeScript.
+**Backend & AI/ML Engineer · Bangalore, India · `Asia/Kolkata`**
+- **Email:** mayankjain1815@gmail.com
+- **GitHub:** https://github.com/mayankjain1815-commits
+
+2nd Year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch — offline-first demos, clear trade-offs, and systems you can explain end to end. Most of my public work is TypeScript and Python.
 
 ![rule](https://img.shields.io/badge/====================-2DE7FF?style=flat-square)
 
-## ![▸](https://img.shields.io/badge/%E2%96%B8-2DE7FF?style=flat-square) Featured — AI/ML portfolio
+## ![▸](https://img.shields.io/badge/%E2%96%B8-2DE7FF?style=flat-square) Featured — 3D Atrium Portfolio (new main landing page)
 
 <p align="center">
-  <img src="assets/portfolio-hero.webp" alt="Animated solar system: ten textured concept planets orbit close to a bright core while 23 repository planets follow eight wider orbit bands with rings and moons" width="720">
+  <img src="assets/portfolio-hero.webp" alt="Animated showcase preview" width="720">
 </p>
 
-Eight self-contained projects — agents, retrieval, drift detection, disaster
-forecasting and an IoT command platform — built from scratch so every design
-decision is mine to explain. Every one runs fully offline in demo mode.
-**[Explore the portfolio](https://github.com/mayankjain1815-commits/ai-ml-portfolio)**
-or open the **[solar landing page](https://github.com/mayankjain1815-commits/ai-ml-portfolio/blob/main/index.html)**.
+I replaced the old landing page with a **3D WebGL Atrium portfolio** (built from the [3d-atrium-portfolio-template](https://github.com/pavanjoshi914/3d-atrium-portfolio-template) by Pavan Joshi, MIT). The 4 featured slots highlight:
 
-<p align="center">
-  <img src="assets/portfolio-systems.webp" alt="Three animated systems: an interactive particle constellation, a rotating wireframe threat globe with radar sweep, and a neural activation graph with signals propagating between layers" width="900">
-</p>
+- **OmniRoute** (TypeScript, Infrastructure) — unified AI proxy/router across 291 providers, fallback, quota pooling, cost control, ~1.53B free tokens/mo budgeting.
+- **Strix** (Python, Security) — AI-powered security scanning for codebases/PRs in CI/CD.
+- **sih-main (SIH 2026)** (Python/XGBoost/FastAPI/React) — district-level weather forecast verification with SHAP (SIH 2026 PS 26079, MoES). Fork synced to upstream.
+- **AI/ML Portfolio (source)** — eight self-contained AI/ML projects + Flask Word Atlas API, offline-first demos, 254 tests, CI.
 
-**Three hand-written canvas systems:**
+**Repo:** [mayank-portfolio-3d-atrium](https://github.com/mayankjain1815-commits/mayank-portfolio-3d-atrium) · **Local preview:** `python3 serve.py` → `http://127.0.0.1:8779/`
 
-- **Particle constellation** — depth-projected nodes, proximity links and cursor parallax.
-- **Threat globe** — wireframe lat/lon sphere, radar sweep and six pulsing sensor positions.
-- **Activation graph** — signals crossing weighted 4→6→6→3 layers with activation pulses.
-
-No WebGL, no libraries, no external assets. The **aurora neon** palette — obsidian
-navy, electric cyan, hot magenta, acid lime, violet and ice white — carries across
-the portfolio, the landing page and these animations. GitHub strips `<script>`
-and `<canvas>` from Markdown, so these are animated WebP recordings; the
-interactive versions live on the landing page.
-
-The landing page is now a **33-world solar system**: ten concept planets near the
-core and 23 repository planets across eight wider orbit bands. Clicking a planet
-opens its full record plus orbital results — definitions and real code anchors
-for words; stack, highlights, linked words and a clone command for repos. Everything
-is served by a small
-[Flask solar atlas](https://github.com/mayankjain1815-commits/ai-ml-portfolio/blob/main/backend/README.md)
-with cross-system search, live stats and an embedded offline fallback.
-
-![rule](https://img.shields.io/badge/====================-FF42C6?style=flat-square)
+> The repo also preserves the full **AI/ML Portfolio** code (`backend/`, `01–08/` projects, docs, CI) linked from the atrium — nothing removed.
 
 ## ![▸](https://img.shields.io/badge/%E2%96%B8-FF42C6?style=flat-square) Live status — `Bhushan2318/sih-main`
 
 ![setup](https://img.shields.io/github/actions/workflow/status/Bhushan2318/sih-main/setup.yml?label=setup&style=flat-square) ![Train](https://img.shields.io/github/actions/workflow/status/Bhushan2318/sih-main/test-backfill-train.yml?label=train&style=flat-square) ![Refresh](https://img.shields.io/github/actions/workflow/status/Bhushan2318/sih-main/refresh-data.yml?label=refresh&style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/Bhushan2318/sih-main?label=last%20commit&style=flat-square) ![Commit activity](https://img.shields.io/github/commit-activity/m/Bhushan2318/sih-main?label=commits/mo&style=flat-square) ![Contributors](https://img.shields.io/github/contributors/Bhushan2318/sih-main?label=contributors&style=flat-square) ![Stars](https://img.shields.io/github/stars/Bhushan2318/sih-main?label=stars&style=flat-square) ![Open issues](https://img.shields.io/github/issues/Bhushan2318/sih-main?label=open%20issues&style=flat-square) ![Repo size](https://img.shields.io/github/repo-size/Bhushan2318/sih-main?label=size&style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Bhushan2318/sih-main?label=main%20language&style=flat-square)
 
-Every badge above is a **live** [shields.io](https://shields.io) endpoint that queries
-GitHub when the image is rendered — none of them are values I typed in.
+Every badge is a **live** shields.io endpoint querying GitHub at render time.
 
 ## ![▸](https://img.shields.io/badge/%E2%96%B8-C4FF4D?style=flat-square) SIH 2026 — district-level weather forecast verification
 
-**[sih-main](https://github.com/Bhushan2318/sih-main)** — predicts where India's medium-range
-weather forecasts will bust, district by district, and explains why with SHAP.
-XGBoost + FastAPI + React. **Selected for the national round of Smart India
-Hackathon 2026**, problem statement 26079 (Ministry of Earth Sciences). Python.
-
-![setup](https://img.shields.io/github/actions/workflow/status/Bhushan2318/sih-main/setup.yml?label=setup&style=flat-square) ![Train](https://img.shields.io/github/actions/workflow/status/Bhushan2318/sih-main/test-backfill-train.yml?label=train&style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/Bhushan2318/sih-main?label=last%20commit&style=flat-square) ![Open issues](https://img.shields.io/github/issues/Bhushan2318/sih-main?label=open%20issues&style=flat-square) ![Contributors](https://img.shields.io/github/contributors/Bhushan2318/sih-main?label=contributors&style=flat-square) ![Stars](https://img.shields.io/github/stars/Bhushan2318/sih-main?label=stars&style=flat-square)
+**[sih-main (Bhushan2318 upstream)](https://github.com/Bhushan2318/sih-main)** — predicts where India's medium-range weather forecasts will bust (district by district), explains why with SHAP. XGBoost + FastAPI + React. **National round (SIH 2026, PS 26079, MoES).** Python (MIT).  
+**My fork:** [mayankjain1815-commits/sih-main](https://github.com/mayankjain1815-commits/sih-main) — synced to upstream `28fc079`.
 
 ![rule](https://img.shields.io/badge/====================-C4FF4D?style=flat-square)
 
-## ![▸](https://img.shields.io/badge/%E2%96%B8-8E64FF?style=flat-square) Languages across all public repositories
+## ![▸](https://img.shields.io/badge/%E2%96%B8-8E64FF?style=flat-square) All public repositories — frontend, backend & architecture
 
-Measured from the GitHub languages API across all 18 non-fork, non-archived public
-repositories (186,875,056 source bytes). Shares are by bytes, not by file or line
-count.
+Full, up-to-date details live in the **[3D Atrium Portfolio repo](https://github.com/mayankjain1815-commits/mayank-portfolio-3d-atrium)** (this is the canonical source of truth):
 
-| Language | Share | Bytes |
-|----------|------:|------:|
-| ![TypeScript](https://img.shields.io/badge/TypeScript-%233178c6.svg?style=flat-square) | 85.0% | 158,904,122 |
-| ![Vue](https://img.shields.io/badge/Vue-%2341b883.svg?style=flat-square) | 4.2% | 7,860,340 |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-%23f1e05a.svg?style=flat-square) | 3.4% | 6,266,659 |
-| ![Python](https://img.shields.io/badge/Python-%233572A5.svg?style=flat-square) | 3.1% | 5,829,544 |
-| ![HTML](https://img.shields.io/badge/HTML-%23e34c26.svg?style=flat-square) | 2.7% | 4,982,070 |
-| ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-%23DA5B0B.svg?style=flat-square) | 1.0% | 1,840,229 |
-| ![SCSS](https://img.shields.io/badge/SCSS-%23c6538c.svg?style=flat-square) | 0.2% | 368,150 |
-| ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square) | 0.2% | 347,015 |
+- **Featured 4 + all repos table** (language, license, stars, what it is, frontend/backend/architecture)
+- **AI/ML Portfolio** (8 projects 01–08): stacks, ports, and architecture diagrams (voice assistant, crew engine, RAG studio, model watch, skill forge, GH activity forge, disaster watch, SENTINEL IoT)
+- **Standalone repos** (OmniRoute, Strix, Agent-Memory-Guard, Agent-Wallet-SDK, CITADEL, Doclify, Feature-Engine, Marketinsight, Next-Role, etc.) with architecture summaries
+- **Run instructions** (Atrium, Word Atlas backend, each AI/ML project, SENTINEL IoT, optional Gemini mode)
 
-Reproduce it:
+Quick links:
+- Portfolio repo: https://github.com/mayankjain1815-commits/mayank-portfolio-3d-atrium
+- AI/ML source (preserved): https://github.com/mayankjain1815-commits/ai-ml-portfolio
+- Upstream SIH: https://github.com/Bhushan2318/sih-main
 
-```sh
-gh api graphql -f query='{ user(login: "mayankjain1815-commits") { repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) { nodes { isArchived languages(first: 100, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } } } } }' \
-  --jq '[.data.user.repositories.nodes[]
-          | select(.isArchived | not)
-          | .languages.edges[] | {name: .node.name, size: .size}]
-         | group_by(.name)
-         | map({name: .[0].name, bytes: (map(.size) | add)})
-         | sort_by(-.bytes)'
-```
+## ![▸](https://img.shields.io/badge/%E2%96%B8-2DE7FF?style=flat-square) Measured snapshot (point-in-time)
 
-## ![▸](https://img.shields.io/badge/%E2%96%B8-2DE7FF?style=flat-square) Measured snapshot
-
-Taken 2026-09-26 from the GitHub REST/GraphQL APIs. Unlike the badges, these are
-point-in-time and will drift.
+Taken 2026-09-26 from GitHub REST/GraphQL APIs (will drift):
 
 | Metric | Value |
 |--------|-------|
-| Public repositories | 18 non-fork, non-archived |
-| Languages present | 25 |
+| Public repositories (non-fork, non-archived, from that snapshot) | 18 |
+| Languages present (that snapshot) | 25 |
 | Source size measured | 186,875,056 bytes |
-| Merged PRs into OmniRoute | 6 |
-| Stars across all repositories | 0 |
+| Stars across all repositories (from your latest API fetch context) | varies; see per-repo list in the portfolio README |
 
-## ![▸](https://img.shields.io/badge/%E2%96%B8-FF42C6?style=flat-square) All public repositories
+## ![▸](https://img.shields.io/badge/%E2%96%B8-FF42C6?style=flat-square) All public repositories (quick list)
 
-| Repository | Primary language | Last commit |
-|------------|------------------|-------------|
-| [`Agent-Memory-Guard`](https://github.com/mayankjain1815-commits/Agent-Memory-Guard) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Agent-Memory-Guard?label=commit&style=flat-square) |
-| [`Agent-Wallet-SDK`](https://github.com/mayankjain1815-commits/Agent-Wallet-SDK) | `TypeScript` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Agent-Wallet-SDK?label=commit&style=flat-square) |
-| [`AI-Slop-Detector`](https://github.com/mayankjain1815-commits/AI-Slop-Detector) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/AI-Slop-Detector?label=commit&style=flat-square) |
-| [`AI-Trading-Bot`](https://github.com/mayankjain1815-commits/AI-Trading-Bot) | `HTML` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/AI-Trading-Bot?label=commit&style=flat-square) |
-| [`CITADEL`](https://github.com/mayankjain1815-commits/CITADEL) | `JavaScript` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/CITADEL?label=commit&style=flat-square) |
-| [`Doclify`](https://github.com/mayankjain1815-commits/Doclify) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Doclify?label=commit&style=flat-square) |
-| [`Feature-Engine`](https://github.com/mayankjain1815-commits/Feature-Engine) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Feature-Engine?label=commit&style=flat-square) |
-| [`Marketinsight`](https://github.com/mayankjain1815-commits/Marketinsight) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Marketinsight?label=commit&style=flat-square) |
-| [`mayankjain1815-commits`](https://github.com/mayankjain1815-commits/mayankjain1815-commits) | — | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/mayankjain1815-commits?label=commit&style=flat-square) |
-| [`MirrorGPT`](https://github.com/mayankjain1815-commits/MirrorGPT) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/MirrorGPT?label=commit&style=flat-square) |
-| [`Movie-Recommendation-System`](https://github.com/mayankjain1815-commits/Movie-Recommendation-System) | `Jupyter Notebook` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Movie-Recommendation-System?label=commit&style=flat-square) |
-| [`n8n`](https://github.com/mayankjain1815-commits/n8n) | `TypeScript` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/n8n?label=commit&style=flat-square) |
-| [`Next-Role`](https://github.com/mayankjain1815-commits/Next-Role) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Next-Role?label=commit&style=flat-square) |
-| [`OmniRoute`](https://github.com/mayankjain1815-commits/OmniRoute) | `TypeScript` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/OmniRoute?label=commit&style=flat-square) |
-| [`ShoppingGPT`](https://github.com/mayankjain1815-commits/ShoppingGPT) | `HTML` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/ShoppingGPT?label=commit&style=flat-square) |
-| [`strix`](https://github.com/mayankjain1815-commits/strix) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/strix?label=commit&style=flat-square) |
-| [`Synapse`](https://github.com/mayankjain1815-commits/Synapse) | `Python` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/Synapse?label=commit&style=flat-square) |
-| [`TrustBoost-PII-Sanitizer`](https://github.com/mayankjain1815-commits/TrustBoost-PII-Sanitizer) | `HTML` | ![last commit](https://img.shields.io/github/last-commit/mayankjain1815-commits/TrustBoost-PII-Sanitizer?label=commit&style=flat-square) |
+See the full table with frontend/backend/architecture in the [portfolio repo README](https://github.com/mayankjain1815-commits/mayank-portfolio-3d-atrium#all-public-repositories--frontend-backend--architecture). Highlights:
 
-![rule](https://img.shields.io/badge/====================-8E64FF?style=flat-square)
-
-## How to read these badges
-
-- **setup**, **Train** and **Refresh** track the most recent completed run of those
-  three workflows on the **default branch** (`main`) — they describe `main`, not a
-  pull request. All three use `github/actions/workflow/status`, which reads the
-  latest completed run; the older `github/workflow/status` endpoint is broken
-  upstream and is not used here. `sih-main` runs seven workflows; only these three
-  are shown, to keep the line readable.
-- **Last commit**, **commit activity**, **open issues**, **contributors**, **repo
-  size**, **top language** and every per-repository badge are queried from GitHub
-  each time the image is fetched, so they stay current on their own.
-- Workflows that have never completed a run on the default branch are **omitted**
-  rather than shown as "no status", which would misrepresent them.
-- Star badges are omitted on purpose for the repositories in the table above: each
-  has 0 stars, so the badge would add noise. `sih-main` does carry a star badge,
-  because it has real stars.
+- `OmniRoute`, `strix`, `Agent-Memory-Guard`, `Agent-Wallet-SDK`, `CITADEL`, `Doclify`, `Feature-Engine`, `Marketinsight`, `Next-Role`, `Movie-Recommendation-System`, `Synapse`, `TrustBoost-PII-Sanitizer`, `ShoppingGPT`, `AI-Slop-Detector`, `AI-Trading-Bot`, `CleanConnect`, `jarvis-mac`, `MirrorGPT`, `n8n`, `sentinel-iot-disaster-command`, `mayankjain1815-commits`, `aera-1`, `sih-main` (fork)
 
 ## License
 
