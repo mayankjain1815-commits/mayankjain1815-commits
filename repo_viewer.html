@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mayank Jain — All Repos (Full Details)</title>
+  <style>
+    :root{--bg:#060918;--panel:#0d1430;--line:#1e2a55;--text:#e9f2ff;--muted:#9bb3d9;--cyan:#2de7ff;--magenta:#ff42c6;--lime:#c4ff4d;--violet:#8e64ff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1200px 600px at 20% 0%,rgba(45,231,255,.08),transparent),var(--bg);color:var(--text)}
+    header{padding:28px 20px 10px;max-width:1200px;margin:0 auto}
+    h1{margin:0 0 8px;font-size:clamp(1.6rem,3vw,2.4rem)}
+    .sub{color:var(--muted);max-width:70ch;line-height:1.5}
+    .bar{max-width:1200px;margin:16px auto 0;padding:0 20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    input,select{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:10px;min-width:240px}
+    button{background:var(--cyan);border:0;color:#001018;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    button:hover{filter:brightness(1.05)}
+    .hint{color:var(--muted);font-size:.9rem}
+    .wrap{max-width:1200px;margin:18px auto 60px;padding:0 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+    .card{background:rgba(13,20,48,.7);border:1px solid var(--line);border-radius:16px;padding:14px 14px 12px;backdrop-filter:blur(6px)}
+    .card h3{margin:0 0 6px;font-size:1.05rem}
+    .card h3 a{color:var(--text);text-decoration:none}
+    .card h3 a:hover{text-decoration:underline}
+    .meta{color:var(--muted);font-size:.85rem;margin-bottom:8px;display:flex;flex-wrap:wrap;gap:8px}
+    .pill{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:.78rem}
+    .pill.lang{border-color:rgba(45,231,255,.4);color:var(--cyan)}
+    .pill.lic{border-color:rgba(196,255,77,.35);color:var(--lime)}
+    .desc{color:var(--text);opacity:.95;line-height:1.45;margin:10px 0 10px}
+    details{margin-top:10px}
+    summary{cursor:pointer;color:var(--violet);font-weight:600}
+    .kv{margin:8px 0 0;color:var(--muted);line-height:1.5}
+    .kv b{color:var(--text)}
+    .err{color:#ffb4b4;background:rgba(255,66,198,.08);border:1px solid rgba(255,66,198,.35);padding:12px;border-radius:12px;max-width:1200px;margin:18px auto 0}
+    footer{max-width:1200px;margin:0 auto 40px;padding:0 20px;color:var(--muted);font-size:.9rem}
+    code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>All Repositories — Full Details</h1>
+    <p class="sub">
+      This page loads from your local portfolio API (<code>http://127.0.0.1:8780</code>).
+      Start it first: <code>cd backend &amp;&amp; python3 server_8780.py</code> (or <code>sh backend/start_8780.sh</code>).
+      Data source is <code>repo_details.json</code> (no guessing).
+    </p>
+  </header>
+
+  <div class="bar">
+    <input id="q" type="text" placeholder="Search by name, language, topic..." />
+    <select id="cat">
+      <option value="">All categories</option>
+    </select>
+    <button id="reload">Reload from API</button>
+    <span class="hint" id="status">Loading…</span>
+  </div>
+
+  <div id="error" class="err" style="display:none"></div>
+
+  <div class="wrap">
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <footer>
+    Tip: keep <code>repo_details.json</code> updated so this page always shows accurate frontend/backend/architecture details.
+  </footer>
+
+<script>
+const API = "http://127.0.0.1:8780";
+let ALL = [];
+
+function esc(s){ return (s||"").toString().replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function card(r){
+  const name = r.name || r.title || r.slug || "repo";
+  const url = r.url || "#";
+  const lang = r.language || "—";
+  const lic = r.license || "—";
+  const stars = (typeof r.stars === "number") ? r.stars : "—";
+  const forks = (typeof r.forks === "number") ? r.forks : "—";
+  const cat = r.category || "";
+  const topics = Array.isArray(r.topics) ? r.topics : [];
+  const desc = r.description || r.summary || "";
+  const fe = r.frontend || "Not specified in repo_details.json";
+  const be = r.backend || "Not specified in repo_details.json";
+  const arch = r.architecture || "Not specified in repo_details.json";
+  const run = r.how_to_run || "";
+  const upstream = r.upstream ? `<div class="kv"><b>Upstream:</b> ${esc(r.upstream)}</div>` : "";
+  return `
+  <article class="card">
+    <h3><a href="${esc(url)}" target="_blank" rel="noreferrer">${esc(name)}</a></h3>
+    <div class="meta">
+      <span class="pill lang">${esc(lang)}</span>
+      <span class="pill lic">${esc(lic)}</span>
+      <span class="pill">⭐ ${esc(String(stars))}</span>
+      <span class="pill">🍴 ${esc(String(forks))}</span>
+      ${cat ? `<span class="pill">${esc(cat)}</span>` : ""}
+    </div>
+    ${desc ? `<div class="desc">${esc(desc)}</div>` : ""}
+    ${topics.length ? `<div class="meta">${topics.map(t=>`<span class="pill">${esc(t)}</span>`).join("")}</div>` : ""}
+    ${upstream}
+    <details>
+      <summary>Frontend / Backend / Architecture (full)</summary>
+      <div class="kv"><b>Frontend:</b> ${esc(fe)}</div>
+      <div class="kv"><b>Backend:</b> ${esc(be)}</div>
+      <div class="kv"><b>Architecture:</b> ${esc(arch)}</div>
+      ${run ? `<div class="kv"><b>How to run:</b> ${esc(run)}</div>` : ""}
+    </details>
+  </article>`;
+}
+
+function applyFilter(){
+  const q = (document.getElementById("q").value||"").toLowerCase().trim();
+  const cat = document.getElementById("cat").value;
+  let list = ALL.slice();
+  if (cat) list = list.filter(r => (r.category||"") === cat);
+  if (q){
+    list = list.filter(r => {
+      const blob = [
+        r.name, r.title, r.slug, r.language, r.license, r.description, r.summary, (r.topics||[]).join(" ")
+      ].join(" ").toLowerCase();
+      return blob.includes(q);
+    });
+  }
+  document.getElementById("grid").innerHTML = list.map(card).join("") || "<p class='hint'>No results.</p>";
+}
+
+async function load(){
+  const status = document.getElementById("status");
+  const err = document.getElementById("error");
+  err.style.display = "none";
+  status.textContent = "Loading from API…";
+  try{
+    const res = await fetch(API + "/api/repos");
+    if(!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    ALL = data.all_repos || [];
+    // categories
+    const cats = Array.from(new Set(ALL.map(r => r.category).filter(Boolean))).sort();
+    const sel = document.getElementById("cat");
+    sel.innerHTML = '<option value="">All categories</option>' + cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");
+    applyFilter();
+    status.textContent = `Loaded ${ALL.length} repos from ${API}`;
+  }catch(e){
+    status.textContent = "Failed to load.";
+    err.style.display = "block";
+    err.textContent = "Could not load from " + API + ". Start the API: cd backend && python3 server_8780.py (then reload). Error: " + e.message;
+  }
+}
+
+document.getElementById("q").addEventListener("input", applyFilter);
+document.getElementById("cat").addEventListener("change", applyFilter);
+document.getElementById("reload").addEventListener("click", load);
+load();
+</script>
+</body>
+</html>
