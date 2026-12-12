@@ -128,3 +128,36 @@ This repo is a clone of `ai-ml-portfolio` with the frontend replaced by the 3D A
 - Customized site content: © Mayank Jain.
 - 3D Atrium template: MIT (see `LICENSE`, originally from pavanjoshi914/3d-atrium-portfolio-template).
 - Individual projects carry their own licenses (listed in the table above).
+
+---
+
+## Live demo (best experience)
+
+**Best combination (recommended):**
+1. **Host the Atrium as a live site (working frontend):** enable **GitHub Pages** in this repo → Settings → Pages → Deploy from branch `main` (root). After it publishes, the interactive 3D site is live at  
+   `https://mayankjain1815-commits.github.io/mayank-portfolio-3d-atrium/` (replace with your actual Pages URL once set).  
+2. **Use this repo + `repo_details.json` as the source of truth (no mistakes):** every featured repo’s details (language, license, stars, topics, frontend/backend/architecture, links) are listed here and mirrored in `repo_details.json`.  
+3. **Optional backend API:** run a tiny local API to serve those details programmatically (see below). When you later integrate the Atrium UI, fetch from this API (or from the committed JSON) so clicks show **fully accurate** repo details.
+
+**Local (full working condition):**
+```bash
+python3 serve.py   # http://127.0.0.1:8779/
+```
+
+> GitHub profile/repo READMEs cannot execute the Three.js scene. The **working Atrium** is the hosted/local site; READMEs are the authoritative text/JSON backup.
+
+## Backend API (detailed repo data, no guessing)
+
+Serves `repo_details.json` (keep it updated when repos change):
+
+```bash
+cd backend
+python3 server.py   # http://127.0.0.1:8778
+```
+
+- `GET /api/health`
+- `GET /api/featured` — the 4 Atrium slots (OmniRoute, Strix, sih-main, AI/ML Portfolio) with full fields
+- `GET /api/repos` — featured list + note
+- `GET /api/repo/<slug>` — e.g. `/api/repo/OmniRoute`, `/api/repo/strix`, `/api/repo/sih-main`, `/api/repo/ai-ml-portfolio`
+
+**Data contract (what you get per repo):** `title`, `repo`, `url`, `upstream` (if any), `language`, `license`, `stars`, `forks`, `topics`, `summary`, `frontend`, `backend`, `architecture`, `how_to_run`, plus `slot` context. Update `repo_details.json` whenever GitHub stats or project details change so the Atrium never shows stale/wrong info.
