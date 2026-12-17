@@ -2,7 +2,9 @@
 
 **Backend & AI/ML Engineer · Bangalore, India · `Asia/Kolkata`**
 - **🌐 Live 3D portfolio (start here):** https://mayankjain1815-commits.github.io/
+- **🧠 Original AI/ML portfolio (Solar Atlas, live):** https://mayankjain1815-commits.github.io/ai-ml-portfolio/
 - **📚 All 26 repos with full details:** https://mayankjain1815-commits.github.io/repo_viewer.html
+- **🗂 Full history in one repo:** https://github.com/mayankjain1815-commits/ai-ml-portfolio (46 commits — every past commit preserved)
 - **Email:** mayankjain1815@gmail.com
 - **GitHub:** https://github.com/mayankjain1815-commits
 
