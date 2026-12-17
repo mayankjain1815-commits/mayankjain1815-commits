@@ -1,6 +1,8 @@
 # Mayank Jain — Portfolio (3D Atrium)
 
 **Backend & AI/ML Engineer · Bangalore, India · `Asia/Kolkata`**
+- **🌐 Live 3D portfolio (start here):** https://mayankjain1815-commits.github.io/
+- **📚 All 26 repos with full details:** https://mayankjain1815-commits.github.io/repo_viewer.html
 - **Email:** mayankjain1815@gmail.com
 - **GitHub:** https://github.com/mayankjain1815-commits
 
@@ -131,20 +133,20 @@ This repo is a clone of `ai-ml-portfolio` with the frontend replaced by the 3D A
 
 ---
 
-## Live demo (best experience)
+## Live portfolio
 
-**Best combination (recommended):**
-1. **Host the Atrium as a live site (working frontend):** enable **GitHub Pages** in this repo → Settings → Pages → Deploy from branch `main` (root). After it publishes, the interactive 3D site is live at  
-   `https://mayankjain1815-commits.github.io/mayank-portfolio-3d-atrium/` (replace with your actual Pages URL once set).  
-2. **Use this repo + `repo_details.json` as the source of truth (no mistakes):** every featured repo’s details (language, license, stars, topics, frontend/backend/architecture, links) are listed here and mirrored in `repo_details.json`.  
-3. **Optional backend API:** run a tiny local API to serve those details programmatically (see below). When you later integrate the Atrium UI, fetch from this API (or from the committed JSON) so clicks show **fully accurate** repo details.
+**Live 3D Atrium:** https://mayankjain1815-commits.github.io/  
+**All 26 repos (grouped, full frontend/backend/architecture):** https://mayankjain1815-commits.github.io/repo_viewer.html
+
+The site is published from `mayankjain1815-commits/mayankjain1815-commits.github.io` (built static output). The source of truth for config, repo data and the viewer is `mayankjain1815-commits/mayank-portfolio-3d-atrium`. A user-page repo is used instead of a project Pages path so the built site's root-relative assets and routes (`/about`, `/work/:slug`) resolve correctly.
 
 **Local (full working condition):**
 ```bash
-python3 serve.py   # http://127.0.0.1:8779/
+python3 serve.py                 # http://127.0.0.1:8779/  (Atrium + repo viewer)
+python3 backend/server_8780.py   # http://127.0.0.1:8780  (optional JSON API)
 ```
 
-> GitHub profile/repo READMEs cannot execute the Three.js scene. The **working Atrium** is the hosted/local site; READMEs are the authoritative text/JSON backup.
+> GitHub profile/repo READMEs cannot execute the Three.js scene. The hosted site and the local server above are the working Atrium; READMEs are the authoritative text/JSON backup.
 
 ## Backend API (detailed repo data, no guessing)
 
